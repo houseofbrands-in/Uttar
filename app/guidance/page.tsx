@@ -23,5 +23,6 @@ export default function GuidanceHome(){return <main style={{background:'#fffaf2'
       <Link href={`/guidance/${t.slug}`} style={{display:'inline-block',color:'#87561c',fontWeight:700,marginTop:10}}>Explore reflection →</Link>
     </article>)}
   </section>
+  <p style={{fontSize:15,color:'#53606b',lineHeight:1.8}}>Looking for an answer to a specific life question? <Link href="/questions" style={{color:'#89591e',textDecoration:'underline'}}>Explore UTTAR’s question and answer library</Link>.</p>
   <p style={{fontSize:14,color:'#53606b'}}>Prefer to ask your own question in English, हिन्दी or Hinglish? <Link href="/gita" style={{color:'#89591e',textDecoration:'underline'}}>Explore the Gita experience</Link>.</p>
   </div></main>}
