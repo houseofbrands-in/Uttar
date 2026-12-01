@@ -4,7 +4,7 @@ import { verses } from '../lib/gita';
 const baseUrl = 'https://getuttar.com';
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const pages = ['/', '/gita', '/gita/library', '/gita/hindi', '/gita/chapters', '/gita/saar/hindi', '/gita/chapter/1', '/gita/chapter/4', '/gita/chapter/6', '/gita/chapter/10', '/gita/chapter/11', '/gita/chapter/15', '/gita/chapter/16', '/ram-shalaka', '/guidance', '/guidance/bhagavad-gita-for-anxiety', '/guidance/bhagavad-gita-for-stress', '/guidance/bhagavad-gita-for-money-problems', '/guidance/bhagavad-gita-for-career-confusion', '/guidance/bhagavad-gita-for-anger'];
+  const pages = ['/', '/gita', '/gita/library', '/gita/hindi', '/gita/chapters', '/gita/saar/hindi', '/gita/chapter/1', '/gita/chapter/4', '/gita/chapter/6', '/gita/chapter/10', '/gita/chapter/11', '/gita/chapter/15', '/gita/chapter/16', '/ram-shalaka', '/ram-shalaka/how-to-use', '/ram-shalaka/prashnavali-hindi', '/gita/shlok', '/gita/karma-yoga', '/gita/nishkama-karma', '/gita/updesh/hindi', '/guidance', '/guidance/bhagavad-gita-for-anxiety', '/guidance/bhagavad-gita-for-stress', '/guidance/bhagavad-gita-for-money-problems', '/guidance/bhagavad-gita-for-career-confusion', '/guidance/bhagavad-gita-for-anger'];
   return [
     ...pages.map((path) => ({
       url: `${baseUrl}${path}`,
